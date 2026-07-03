@@ -1,0 +1,15 @@
+diff --git a/arch/arm/boot/dts/st/stm32mp157f-dk2.dts b/arch/arm/boot/dts/st/stm32mp157f-dk2.dts
+index e22df14a0..d296fc84b 100644
+--- a/arch/arm/boot/dts/st/stm32mp157f-dk2.dts
++++ b/arch/arm/boot/dts/st/stm32mp157f-dk2.dts
+@@ -165,3 +165,10 @@ bluetooth {
+ 		vddio-supply = <&v3v3>;
+ 	};
+ };
++
++&usart3 {
++    pinctrl-names = "default", "sleep";
++    pinctrl-0 = <&usart3_pins_a>;
++    pinctrl-1 = <&usart3_sleep_pins_a>;
++    status = "okay";
++};

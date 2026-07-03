@@ -1,0 +1,15 @@
+diff --git a/utils/dnp3_src/CMakeLists.txt b/utils/dnp3_src/CMakeLists.txt
+index a94cc67..7e57475 100644
+--- a/utils/dnp3_src/CMakeLists.txt
++++ b/utils/dnp3_src/CMakeLists.txt
+@@ -1,6 +1,10 @@
+ cmake_minimum_required (VERSION 2.8)
+ 
+ project (opendnp3)
++include_directories(
++    ${CMAKE_SOURCE_DIR}/cpp/libs/include
++    ${CMAKE_SOURCE_DIR}/cpp/libs/src
++)
+ set(OPENDNP3_MAJOR_VERSION 2)
+ set(OPENDNP3_MINOR_VERSION 2)
+ set(OPENDNP3_MICRO_VERSION 1)

@@ -1,0 +1,9 @@
+distribution_pkg/snap7
+distribution_pkg/pymodbus-2.5.3.tar.gz
+distribution_pkg/python-dotenv-1.0.1.tar
+distribution_pkg/build-openstlinuxweston-stm32mp15-disco/workspace
+distribution_pkg/build-openstlinuxweston-stm32mp15-disco/tmp-glibc
+distribution_pkg/build-openstlinuxweston-stm32mp15-disco/sstate-cache
+distribution_pkg/build-openstlinuxweston-stm32mp15-disco/downloads
+distribution_pkg/build-openstlinuxweston-stm32mp15-disco/cache
+distribution_pkg/build-openstlinuxweston-stm32mp15-disco/buildhistory
